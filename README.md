@@ -1,9 +1,7 @@
-# Tiny Checkers 32-Bit Bitboard Engine
+# Tiny Checkers 32-Bit SWAR Bitboard Engine
 
-A deterministic 8x8 English draughts (checkers) engine written from scratch in Python 3.13 standard library, packed to <= 4,096 bytes for `tiny-checkers-01-run-20261201`.
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/GGolderR/tiny-checkers-engine-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/GGolderR/tiny-checkers-engine-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-## Architecture
-- 32-bit SWAR bitboard representation (`bm`, `wm`, `K`) with zero-allocation bit-shift move generation
-- Negamax alpha-beta with PVS, Iterative Deepening, Aspiration Windows, Transposition Table, Quiescence Search (forced captures), Killer/History heuristics, Null-Window/LMR/RFP/LMP pruning
-- Rich positional evaluation: material, PST, back-rank guards, mobility, centralization, passed/runaway men, king endgame opposition & centralization, trade-down bonus
-- Fixed deterministic node budget per move (no clock dependence, 100% replay-deterministic)
+Deterministic 8x8 English draughts engine in 4,082 bytes of Python 3.13 standard library for [make.fun/bounty/tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201): 32-bit SWAR bitboards, packed 4x256 tapered Texel-tuned PST byte-tables, PVS/LMR/RFP/TT/quiescence search under a fixed deterministic node budget.

@@ -1,0 +1,8 @@
+src.py
+bench.py
+tune.py
+train_nnue.py
+nnue_weights.json
+__pycache__/
+*.tar.gz
+*.log
